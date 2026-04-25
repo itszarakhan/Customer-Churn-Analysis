@@ -1,5 +1,7 @@
 # 🎬 Netflix Customer Churn Analysis & Recommendation System
 
+---
+
 ## 📌 Project Overview
 This project focuses on predicting customer churn in a Netflix-like OTT platform using Machine Learning. It integrates **churn prediction, customer segmentation, and a rule-based recommendation system** into a single analytical framework.
 
